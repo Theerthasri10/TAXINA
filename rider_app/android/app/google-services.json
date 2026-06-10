@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "952367321893",
+    "project_id": "saferide-driver-f4ed6",
+    "storage_bucket": "saferide-driver-f4ed6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952367321893:android:3e345079ef39efadda80cc",
+        "android_client_info": {
+          "package_name": "com.example.driver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvKgqTh-TGWt3i6-ezxuupFObpL_uO064"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952367321893:android:5eefbe8717bcbc48da80cc",
+        "android_client_info": {
+          "package_name": "com.taxi.rider_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvKgqTh-TGWt3i6-ezxuupFObpL_uO064"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952367321893:android:a25fa13091ecf21ada80cc",
+        "android_client_info": {
+          "package_name": "com.taxina.taxina_driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvKgqTh-TGWt3i6-ezxuupFObpL_uO064"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
